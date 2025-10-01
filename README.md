@@ -56,6 +56,3 @@ The goal of this project is to build an **interactive and insightful Power BI da
 - **DAX (Data Analysis Expressions)** – Calculations for KPIs & measures
 
 ---
-
-## 📂 Project Structure
-
